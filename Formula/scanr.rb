@@ -1,7 +1,7 @@
 class Scanr < Formula
   desc "Static analysis and search for TypeScript and JavaScript"
   homepage "https://github.com/nikuscs/scanr"
-  version "0.5.2"
+  version "0.5.4"
   license "MIT"
 
   livecheck do
@@ -11,15 +11,15 @@ class Scanr < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nikuscs/scanr/releases/download/v0.5.2/scanr-macos-arm64.tar.gz"
-      sha256 "7299da4c7b68893fe914335c27df3351076e03ec17f2729c5e57e6d3011f0d97"
+      url "https://github.com/nikuscs/scanr/releases/download/v0.5.4/scanr-macos-arm64.tar.gz"
+      sha256 "70f8c98ec809ba099239acd7ead4e083f36869161cb8645ee2037ed3b6d8e959"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nikuscs/scanr/releases/download/v0.5.2/scanr-linux-x64.tar.gz"
-      sha256 "057ccc576b6674cd219d907c06ea1274c4500160f125b31fbf8c228465184fc2"
+      url "https://github.com/nikuscs/scanr/releases/download/v0.5.4/scanr-linux-x64.tar.gz"
+      sha256 "e7e33e456138e9ae6bb0277f1b72561584853f8a64718c7396a1841062aa4516"
     end
   end
 
